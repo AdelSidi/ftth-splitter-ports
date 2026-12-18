@@ -1,33 +1,33 @@
-# Ports des splitters FTTH
+# FTTH splitter ports
 
-Application web de suivi de l'occupation des ports des splitters FTTH. Chaque splitter principal a 8 sous-splitters (A à H) de 8 ports clients.
+Web application to track the occupancy of FTTH splitter ports. Each main splitter has 8 sub-splitters (A to H), each with 8 customer ports.
 
-Développée par Adel Sidi M'Hamed pour le Département Fibre Optique de RIMATEL, en Mauritanie.
+Developed by Adel Sidi M'Hamed for the Fiber Optics Department of RIMATEL, Mauritania.
 
-> **Outil interne : le code source n'est pas publié.** Les captures ont été faites avec des données fictives.
+> **Internal tool: the source code is not published.** The screenshots were taken with fictitious data. The interface is in French.
 
-## Aperçu
+## Overview
 
-![Vue d'ensemble](captures/01-vue-ensemble.png)
-*Chiffres clés du réseau et grille des ports d'un splitter : actifs, libres, à libérer, non relevés.*
+![Overview](captures/01-vue-ensemble.png)
+*Key network figures and the port grid of a splitter: active, free, to be freed, not surveyed.*
 
-![Modifier un port](captures/02-port.png)
-*Fiche d'un port : statut, client, interface, état de l'ONT, date de raccordement et historique.*
+![Editing a port](captures/02-port.png)
+*Port record: status, customer, interface, ONT state, connection date and history.*
 
-![Ports à libérer](captures/03-sous-splitters.png)
-*Listes d'action : ports résiliés à libérer et sous-splitters où raccorder un nouveau client.*
+![Ports to free](captures/03-sous-splitters.png)
+*Action lists: terminated ports to free, and sub-splitters where a new customer can be connected.*
 
-## Fonctionnalités
+## Features
 
-- **Grille des ports** de chaque splitter, avec un code couleur par statut : actif, libre, résilié à libérer, réservé, hors service, non relevé.
-- **Chiffres clés** : clients actifs, ports libres, résiliés à libérer, sous-splitters saturés.
-- **Listes d'action** pour les équipes : ports à libérer et sous-splitters les plus disponibles.
-- **Clients non connectés** repérés sur leur port : ONT Down, Dying gasp, Inactive.
-- **Recherche** par client, interface ou splitter, filtre par cabinet.
-- **Journal des interventions** signé avec le nom de la personne connectée.
-- **Travail à plusieurs** : la page se met à jour seule quand un collègue modifie un port.
-- Données de départ reprises du fichier Excel de relevé des ports.
+- **Port grid** for each splitter, color-coded by status: active, free, terminated (to be freed), reserved, out of service, not surveyed.
+- **Key figures**: active customers, free ports, terminated ports to free, saturated sub-splitters.
+- **Action lists** for field teams: ports to free and sub-splitters with the most free ports.
+- **Disconnected customers** flagged on their port: ONT Down, Dying gasp, Inactive.
+- **Search** by customer, interface or splitter, and filter by cabinet.
+- **Intervention log** signed with the name of the logged-in user.
+- **Multi-user**: the page updates automatically when a colleague changes a port.
+- Initial data imported from the Excel port survey file.
 
 ## Technologies
 
-Interface en HTML, CSS et JavaScript. Serveur Python (Flask) avec une API JSON et une base SQLite, comptes avec mots de passe hachés.
+HTML, CSS and JavaScript interface. Python server (Flask) with a JSON API and an SQLite database, and accounts with hashed passwords.
